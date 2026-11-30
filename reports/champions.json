@@ -1,18 +1,21 @@
 {
  "promotable": true,
- "updated_at": "2026-11-23 11:03 UTC",
+ "updated_at": "2026-11-30 12:05 UTC",
  "threshold_excess_pct": 0.5,
  "champion": {
   "strategy": "golden_cross",
   "params": {},
-  "excess_pct": 2.7,
+  "excess_pct": 2.78,
   "eligible": true
  },
  "runner_up": [
   {
-   "strategy": "mean_reversion",
-   "params": {},
-   "excess_pct": 2.69
+   "strategy": "golden_cross",
+   "params": {
+    "fast": 39,
+    "slow": 178
+   },
+   "excess_pct": 2.75
   },
   {
    "strategy": "mean_reversion",
@@ -24,12 +27,12 @@
     "overbought": 69,
     "exit_rsi": 61
    },
-   "excess_pct": 2.68
+   "excess_pct": 2.74
   },
   {
-   "strategy": "guarded_rsi2",
+   "strategy": "mean_reversion",
    "params": {},
-   "excess_pct": 2.67
+   "excess_pct": 2.73
   }
  ]
 }
