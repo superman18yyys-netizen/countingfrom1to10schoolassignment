@@ -1,35 +1,42 @@
 {
  "promotable": true,
- "updated_at": "2026-12-07 11:55 UTC",
+ "updated_at": "2026-12-14 17:52 UTC",
  "threshold_excess_pct": 0.5,
  "champion": {
-  "strategy": "mean_reversion",
-  "params": {
-   "rsi_period": 20,
-   "bb_period": 36,
-   "bb_std": 2.857,
-   "oversold": 35,
-   "overbought": 69,
-   "exit_rsi": 61
-  },
-  "excess_pct": 2.87,
+  "strategy": "guarded_rsi2",
+  "params": {},
+  "excess_pct": 4.02,
   "eligible": true
  },
  "runner_up": [
   {
-   "strategy": "guarded_rsi2",
-   "params": {},
-   "excess_pct": 2.86
+   "strategy": "momentum",
+   "params": {
+    "ema_fast": 22,
+    "ema_slow": 20,
+    "trend_ema": 180
+   },
+   "excess_pct": 4.01
   },
   {
-   "strategy": "adaptive_grid",
-   "params": {},
-   "excess_pct": 2.85
+   "strategy": "golden_cross",
+   "params": {
+    "fast": 59,
+    "slow": 123
+   },
+   "excess_pct": 3.96
   },
   {
    "strategy": "mean_reversion",
-   "params": {},
-   "excess_pct": 2.84
+   "params": {
+    "rsi_period": 20,
+    "bb_period": 36,
+    "bb_std": 2.857,
+    "oversold": 35,
+    "overbought": 69,
+    "exit_rsi": 61
+   },
+   "excess_pct": 3.93
   }
  ]
 }
